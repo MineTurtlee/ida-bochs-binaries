@@ -15,6 +15,7 @@ PLATFORM_SUBDIRS = {
     ("linux", "arm64"): "linux-aarch64",
     ("win32", "AMD64"): "windows-x86_64",
     ("win32", "ARM64"): "windows-aarch64",
+    ("darwin", "x86_64"): "macos-x86_64"
 }
 
 
