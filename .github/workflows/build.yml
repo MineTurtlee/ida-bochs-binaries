@@ -83,8 +83,8 @@ jobs:
             msys2_packages: mingw-w64-clang-aarch64-cc
           - os: macos-latest
             platform: macos-aarch64
-          - os: macos-x86_64
-            platform: macos-26-intel
+          - os: macos-26-intel
+            platform: macos-x86_64
     steps:
       - uses: actions/checkout@v4
         with:
